@@ -1,14 +1,40 @@
-# S&P 500 Return Value Prediction
+# S&P 500 Return Prediction
 
-**Authors: Hardy Andres Reinhold, Karl Laine, Rein Urmet**
+**Authors:** Hardy Andres Reinhold, Karl Laine, Rein Urmet
 
-Motivation: to learn more about the stock world, while also mixing it with machine learning.
+**Motivation:** Learn more about financial markets while applying machine learning techniques.
 
-Goal: to design and implement a model capable of predicting the next day’s excess market return and translating these predictions into a trading strategy that respects a predefined volatility constraint.
+**Goal:** Design and implement a model capable of predicting the next day’s excess market return and translating these predictions into a trading strategy that respects a predefined volatility constraint.
 
+---
 
 ## Contents
 
+The repository contains code for models and data preprocessing.
 
-## Manual
+### Data Files
 
+| File                  | Description                                           |
+| --------------------- | ----------------------------------------------------- |
+| `train.csv`           | Kaggle-provided training dataset                      |
+| `test.csv`            | Kaggle-provided test dataset                          |
+| `data_preprocess.csv` | Processed training data after cleaning and imputation |
+| `unique_values.txt`   | Reference file showing unique values in each column   |
+| `requirements.txt`    | List of Python dependencies required for the project  |
+
+### Code
+
+| Folder/File  | Description                                                                            |
+| ------------ | -------------------------------------------------------------------------------------- |
+| `Models/`    | Contains different models tried on the processed dataset, including evaluation scripts |
+| `data.ipynb` | Jupyter notebook for data exploration, preprocessing, and initial analysis             |
+
+---
+
+## Notes
+
+* The primary target variable is `forward_returns` — the next-day return of the S&P 500.
+* Preprocessing includes handling missing values for time-sensitive features (Price, Market, Volatility, Momentum) using forward/backward fill and removing irrelevant or redundant columns.
+* Evaluation metrics for models include RMSE and R² for regression performance.
+
+---
