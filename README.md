@@ -35,6 +35,11 @@ The repository contains code for models and data preprocessing.
 
 * The primary target variable is `forward_returns` — the next-day return of the S&P 500.
 * Preprocessing includes handling missing values for time-sensitive features (Price, Market, Volatility, Momentum) using forward/backward fill and removing irrelevant or redundant columns.
-* Evaluation metrics for models include RMSE and R² for regression performance.
+* Evaluation metrics for models include MSE and R² for regression performance.
 
 ---
+
+## How to run the project
+
+* Execute all cells in data.ipynb to prepare the dataset.
+* After that, open and run any notebook inside the Models/ folder to see the model outputs.
